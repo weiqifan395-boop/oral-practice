@@ -1,0 +1,16 @@
+﻿# Python
+__pycache__/
+*.pyc
+.env
+
+# Temp files
+~$*.docx
+build.py
+write_css.py
+build_final.py
+
+# Resume assets (unrelated to oral_practice)
+resume_assets/
+resume_render/
+build_truthful_resume.py
+*.docx
